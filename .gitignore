@@ -1,0 +1,13 @@
+# Compilados
+build/
+dist/
+out/
+target/
+*.class
+
+# IDEs
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+.claude/
